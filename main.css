@@ -1,0 +1,153 @@
+@font-face {
+  font-family: "PlusJakarta";
+  src: url(fonts/PlusJakartaSans-Regular.woff2);
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "PlusJakarta";
+  src: url(fonts/PlusJakartaSans-SemiBold.woff2);
+  font-weight: 600;
+}
+
+body {
+  margin: 0;
+}
+
+.main-padding {
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+header {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav {
+  margin-left: auto;
+  font-family: "PlusJakarta";
+  font-size: 24px;
+  color: #B6B6C3;
+  display: flex;
+  gap: 30px;
+  font-weight: 400;
+}
+
+nav span {
+  font-weight: 600;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.change-mode {
+  font-family: "PlusJakarta";
+  font-size: 24px;
+  color: #B6B6C3;
+  font-weight: 400;
+  padding-left: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+#mode {
+  width: 50px;
+  height: 25px;
+  border-radius: 15px;
+  background-color: #D9D9D9;
+  box-shadow: inset rgb(0 0 0 / 25%) -1px 2px 4px;
+  border: none;
+  padding: 1px;
+}
+
+#mode span {
+  display: block;
+  width: 23px;
+  height: 23px;
+  background-color: #7B0D1E;
+  border-radius: 50%;
+  box-shadow: rgba(255, 255, 255, 0.25) 1px 1px 4px;
+}
+
+.dark-theme {
+  background-color: #1C1C24;
+}
+
+#heroShot {
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+  gap: 15px;
+  margin-top: 30px;
+  max-height: calc(100dvh - 7.5px);
+  overflow: hidden;
+}
+
+#heroShot .images-container {
+  display: flex;
+  gap: 15px;
+  width: 70%;
+  position: relative;
+}
+
+#heroShot .images-container img {
+  height: auto;
+  width: 50%;
+}
+
+#heroShot h2 {
+  font-family: "PlusJakarta";
+  color: #B6B6C3;
+  font-size: 24px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding-bottom: 5px;
+}
+
+#heroShot .info-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#heroShot span {
+  font-family: "PlusJakarta";
+  color: #B6B6C3;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.title-container {
+  position: absolute;
+  right: 30px;
+  background-color: #B6B6C3;
+  padding: 10px;
+  top: 15dvh;
+  width: 50%;
+}
+
+h1 {
+  color: #0F0F14;
+  font-family: "PlusJakarta";
+  font-weight: 600;
+  font-size: 50px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.title-container span {
+  font-family: "PlusJakarta";
+  color: #0F0F14 !important;
+  font-size: 30px;
+  text-transform: uppercase;
+
+}
